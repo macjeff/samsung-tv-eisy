@@ -4,6 +4,7 @@
 
 See whether each Samsung TV in your home is on, and let your programs control the newer ones: power, volume, mute, source, HDMI and home. It works over your own network, with no Samsung account or SmartThings. Direct alerts to UD Mobile and by voice on Alexa, with no program to write (voice needs the Alexa Devices plugin).
 
+- Not all TVs support all features.
 - Name each TV it finds, then press Allow on the TV once.
 - TVs made before 2016 show On or Off only, and turning on needs a TV that can wake over the network.
 - Alerts when a TV's software version changes, its remote control becomes Not Allowed, or it has not been seen for 3 days. An optional daily report gives each TV's status.
@@ -14,6 +15,8 @@ See whether each Samsung TV in your home is on, and let your programs control th
 7-day free trial.
 
 FULLY COMPATIBLE WITH NEW EISY PLUGINS.
+
+**Not all TVs support all features.**
 
 ## Set up each TV
 
