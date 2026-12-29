@@ -1,0 +1,227 @@
+{
+  "editors": [
+    {
+      "id": "ED_CTL_ST",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0,1",
+          "names": {
+            "0": "Not Connected",
+            "1": "Connected"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tv_count",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 0,
+          "max": 100,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "tv_state",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-1",
+          "names": {
+            "0": "Off",
+            "1": "On"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tv_version",
+      "ranges": [
+        {
+          "subset": "0",
+          "uom": "25",
+          "names": {
+            "0": "None"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tv_allow",
+      "ranges": [
+        {
+          "uom": "25",
+          "subset": "0-3",
+          "names": {
+            "0": "Not Yet",
+            "1": "Allowed",
+            "2": "Press Allow On TV",
+            "3": "Not Allowed"
+          }
+        }
+      ]
+    },
+    {
+      "id": "tv_hdmi",
+      "ranges": [
+        {
+          "uom": "56",
+          "min": 1,
+          "max": 4,
+          "prec": 0
+        }
+      ]
+    },
+    {
+      "id": "ED_CONTROLLER_ST",
+      "ranges": [
+        {
+          "subset": "0,1",
+          "uom": "25",
+          "names": {
+            "0": "Not Connected",
+            "1": "Connected"
+          }
+        }
+      ]
+    }
+  ],
+  "nodedefs": [
+    {
+      "id": "controller",
+      "name": "Samsung TV",
+      "icon": "GenericCtl",
+      "properties": [
+        {
+          "id": "GV1",
+          "name": "TVs Found",
+          "editor": "tv_count"
+        },
+        {
+          "id": "ST",
+          "name": "Status",
+          "editor": "ED_CONTROLLER_ST"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "DISCOVER",
+            "name": "Search For TVs"
+          },
+          {
+            "id": "RESTART",
+            "name": "Restart Plugin"
+          },
+          {
+            "id": "TESTALERT",
+            "name": "Send Test Alert"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "samsungtv",
+      "name": "Samsung TV",
+      "icon": "Output",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Status",
+          "editor": "tv_state"
+        },
+        {
+          "id": "GV1",
+          "name": "Remote Control",
+          "editor": "tv_allow"
+        },
+        {
+          "id": "GV2",
+          "name": "Software Version",
+          "editor": "tv_version"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": [
+          {
+            "id": "CONNECT",
+            "name": "Connect"
+          },
+          {
+            "id": "DON",
+            "name": "Turn On"
+          },
+          {
+            "id": "DOF",
+            "name": "Turn Off"
+          },
+          {
+            "id": "VOLUP",
+            "name": "Volume Up"
+          },
+          {
+            "id": "VOLDN",
+            "name": "Volume Down"
+          },
+          {
+            "id": "MUTE",
+            "name": "Mute or Unmute"
+          },
+          {
+            "id": "SOURCE",
+            "name": "Source Menu"
+          },
+          {
+            "id": "HDMI",
+            "name": "HDMI Input",
+            "parameters": [
+              {
+                "id": "",
+                "editor": "tv_hdmi",
+                "name": "Number"
+              }
+            ]
+          },
+          {
+            "id": "HOME",
+            "name": "Home Screen"
+          }
+        ]
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    },
+    {
+      "id": "samsungtvbasic",
+      "name": "Older Samsung TV",
+      "icon": "Output",
+      "properties": [
+        {
+          "id": "ST",
+          "name": "Status",
+          "editor": "tv_state"
+        }
+      ],
+      "cmds": {
+        "sends": [],
+        "accepts": []
+      },
+      "links": {
+        "ctl": [],
+        "rsp": []
+      }
+    }
+  ],
+  "linkdefs": []
+}
